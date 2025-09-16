@@ -19,6 +19,9 @@ from django.urls import path
 from app import views
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('stu_list/', views.stu_list, name='stu_list'),
-    path('stu_details/<int:pk>',views.stu_details,name='stu_details'),
+    # path('stu_list/', views.stu_list, name='stu_list'),
+    # path('stu_details/<int:pk>',views.stu_details,name='stu_details'),
+    path('list/', views.List.as_view(), name='List'),
+    path('detail/<int:pk>/', views.Detail.as_view(), name='Detail'),
+
 ]
